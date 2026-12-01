@@ -30,19 +30,21 @@ Daños y perjuicios: El desarrollador se exime de toda responsabilidad por daño
 El acceso, descarga o uso de esta aplicación implica la aceptación plena y sin reservas de todas y cada una de las disposiciones incluidas en este documento. Si no está de acuerdo con estos términos, deberá abstenerse de utilizar la aplicación.
 
 # Política de Privacidad
-Última actualización: 29 de octubre de 2026.
+Última actualización: 27 de noviembre de 2026.
 
 1. Responsable
 La aplicación «Calculadora de Precios Venezuela» es desarrollada y administrada por Alexander Galindez, desarrollador independiente. Contacto: galindez858@gmail.com.
 
 2. Datos que recopila la aplicación
-Ninguno. La aplicación no requiere cuenta, no solicita permisos sensibles (ubicación, contactos, cámara, micrófono o archivos), no incluye publicidad y no usa herramientas de análisis ni de seguimiento. Solo utiliza el acceso a internet.
+Ninguno. La aplicación no requiere cuenta, no solicita permisos sensibles (ubicación, contactos, cámara, micrófono o acceso general a archivos), no incluye publicidad y no usa herramientas de análisis ni de seguimiento. Solo utiliza el acceso a internet y el permiso de Android para consultar el estado de la conexión de red, que sirve únicamente para saber si el teléfono tiene internet y actualizar las tasas al volver la conexión; esa información no sale de tu dispositivo. Los archivos que eliges con el selector del sistema para cargar un inventario se leen únicamente para ese fin.
 
 3. Datos que se guardan en tu dispositivo
-El historial de cálculos que guardas (montos, tasas utilizadas y el nombre opcional del producto o servicio), las últimas tasas descargadas y algunas preferencias de uso (como el tema o el color). Se guardan únicamente en el almacenamiento de la aplicación en tu dispositivo, no se envían al desarrollador ni a terceros, y puedes borrarlos con el botón de borrar el historial, desinstalando la aplicación o borrando sus datos desde los ajustes de Android.
+El historial de cálculos que guardas (montos, tasas utilizadas y el nombre opcional del producto o servicio), las últimas tasas descargadas y el historial de tasas que usa el gráfico de la pestaña de tasa cambiaria, los inventarios que cargas (productos, códigos, precios y existencias de tus archivos u hojas; el costo de los productos no se guarda) junto con los enlaces de Google Sheets que pegas, y algunas preferencias de uso (como el tema o el color). Se guardan únicamente en el almacenamiento de la aplicación en tu dispositivo, no se envían al desarrollador ni a terceros, y puedes borrarlos con el botón de borrar el historial, con el botón «Borrar» de cada inventario, desinstalando la aplicación o borrando sus datos desde los ajustes de Android.
 
 4. Conexiones a internet
-Para mostrar las tasas de cambio, la aplicación consulta servicios públicos de terceros (Yadio, DolarApi y chitty-bcv-api, indicados en la ventana «Acerca de»). Como ocurre con cualquier conexión a internet, esos servicios pueden recibir datos técnicos como la dirección IP, y se rigen por sus propias condiciones y políticas. La aplicación no les envía tu historial ni tus cálculos.
+Para mostrar las tasas de cambio, la aplicación consulta servicios públicos de terceros (Yadio, DolarApi y chitty-bcv-api, indicados en la ventana «Acerca de»). Como ocurre con cualquier conexión a internet, esos servicios pueden recibir datos técnicos como la dirección IP, y se rigen por sus propias condiciones y políticas. La aplicación no les envía tu historial ni tus cálculos. Para el gráfico de la pestaña «Calculadora de Tasa Cambiaria», la aplicación descarga historiales de tasas de Yadio (desde su servidor de datos, web2.xekura.io) o de DolarApi, según la fuente que elijas en el gráfico; esos servidores también pueden recibir datos técnicos como la dirección IP y se rigen por sus propias condiciones y políticas.
+
+Si cargas un inventario desde un enlace de Google Sheets, la aplicación descarga esa hoja directamente desde Google: al cargarla, al pulsar «Actualizar» y, mientras la aplicación está abierta, de forma automática al abrirla y cada hora (puedes apagarlo en el panel «Inventarios»). Google puede recibir datos técnicos como la dirección IP y el enlace de la hoja, y se rige por sus propias condiciones y políticas. El contenido de tu inventario no se envía al desarrollador ni a otros servicios.
 
 Búsqueda de actualizaciones (versión de distribución directa, fuera de Google Play): al pulsar «Buscar actualizaciones», la aplicación consulta el servicio público de GitHub para saber si existe una versión nueva. Esa consulta no incluye tu historial ni tus cálculos, y GitHub puede recibir datos técnicos como la dirección IP.
 
